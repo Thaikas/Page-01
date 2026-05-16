@@ -1,0 +1,14 @@
+{
+  "keywords": {
+    "price": "Hi! Thanks for asking 😊 Please send us a DM for pricing details!",
+    "cost": "Hi! Thanks for asking 😊 Please send us a DM for pricing details!",
+    "how much": "Hi! Thanks for asking 😊 Please send us a DM for pricing details!",
+    "info": "Hello! For more information, please send us a direct message and we'll get back to you!",
+    "details": "Hello! For more information, please send us a direct message and we'll get back to you!",
+    "interested": "Thank you for your interest! Please DM us and we'll help you out 🙌",
+    "order": "We'd love to help! Please send us a DM to place your order 📩",
+    "available": "Hi! Please DM us to check availability 📩"
+  },
+  "default_reply": null,
+  "already_replied_message": "Thanks for your comment! 😊"
+}
